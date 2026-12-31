@@ -9,6 +9,10 @@
 | macOS на Apple Silicon | `MiningDesk-…-macOS-arm64.zip` |
 | Windows x64 | `MiningDesk-…-Windows-x64.zip` |
 
+## 0.37.1 · Проверки расчётов и отчётов
+
+Уточнены проверки DV06, DV09, DV18 и VK07, пояснения VK09 и VK10. При импорте CD19 проверяются единицы и результаты. [Подробности и ограничения](https://github.com/LamFex/miningdesk-releases/releases/tag/v0.37.1)
+
 ## 0.37.0 · Образ шахты и напряжения
 
 
